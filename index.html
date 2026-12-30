@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday | Special Best Friend</title>
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         PAGE 1 : SECRET LOGIN
+    ====================================== -->
+
+    <section id="loginPage" class="login-page">
+
+        <div class="login-container">
+
+            <div class="login-icon">🎁</div>
+
+            <h1>Hey, Special Person!</h1>
+
+            <p>
+                A little surprise is waiting for you.
+                Enter your secret details to unlock it.
+            </p>
+
+            <form id="loginForm">
+
+                <div class="input-group">
+                    <label for="userId">Your Special ID</label>
+
+                    <input
+                        type="text"
+                        id="userId"
+                        placeholder="Enter your ID"
+                        required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Secret Password</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter password"
+                        required
+                    >
+                </div>
+
+                <button type="submit" id="loginBtn">
+                    Unlock Your Surprise ❤️
+                </button>
+
+                <p id="loginError"></p>
+
+            </form>
+
+            <div class="login-footer">
+                Made with special memories ❤️
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         PAGE 2 : BIRTHDAY WEBSITE
+    ====================================== -->
+
+    <main id="birthdayPage" class="birthday-page">
+
+        <!-- NAVIGATION -->
+
+        <header class="navbar">
+
+            <div class="logo">
+                 ❤️
+            </div>
+
+            <nav>
+                <a href="#home">HOME</a>
+                <a href="#wishes">WISHES</a>
+                <a href="#memories">MEMORIES</a>
+                <a href="#surprise">SURPRISE</a>
+            </nav>
+
+        </header>
+
+
+        <!-- =====================================
+             HERO SECTION
+        ====================================== -->
+
+        <section id="home" class="hero-section">
+
+            <div class="balloons">
+
+                <span class="balloon">🎈</span>
+                <span class="balloon">🐋</span>
+                <span class="balloon">🎀</span>
+                <span class="balloon">🤍</span>
+                <span class="balloon">♛</span>
+                <span class="balloon">🌏</span>
+                <span class="balloon">🦋</span>
+                <span class="balloon">🩷</span>
+                <span class="balloon">🤍</span>
+                <span class="balloon">🎂</span>
+                <span class="balloon">🎈</span>
+                <span class="balloon">🦋</span>
+                
+
+            </div>
+
+            <div class="hero-left">
+
+                <p class="small-heading">
+                    A SPECIAL DAY FOR A SPECIAL PERSON
+                </p>
+
+                <h1>
+                    HAPPY
+                    <span>BIRTHDAY</span>
+                    TO YOU PURAAA
+                </h1>
+
+                <p>
+                    Today is all about you!
+                    Let's celebrate this beautiful day
+                    with happiness and memories.
+                </p>
+
+                <a href="#wishes" class="hero-button">
+                    LET'S CELEBRATE
+                </a>
+
+            </div>
+
+
+            <div class="hero-right">
+
+                <!-- BIRTHDAY DATE -->
+
+                <h2>YOUR SPECIAL DAY</h2>
+
+                <h3 id="birthdayDate">
+                    01 · 01 · 2007
+                </h3>
+
+                <div class="celebrate-box">
+
+                    <h2>LET'S CELEBRATE</h2>
+
+                    <p>
+                        Some people make life beautiful
+                        just by being a part of it.
+                        You are one of those people.
+                    </p>
+
+                </div>
+
+                <div class="cake-placeholder">
+                    🎂
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             MUSIC SECTION
+        ====================================== -->
+
+        <section class="music-section">
+
+            <h2>🎵 A SONG FOR YOU</h2>
+
+            <p>
+                This special song is dedicated to you.
+            </p>
+
+            <!-- ADD YOUR SONG HERE -->
+
+            <audio id="birthdayMusic" loop>
+
+                <source
+                    src="./Dooron Dooron - Dooron Dooron (128 kbps).mp3"
+                    type="audio/mpeg"
+                >
+
+            </audio>
+
+            <button id="musicBtn" type="button">
+                ▶ PLAY MUSIC
+            </button>
+
+        </section>
+
+
+        <!-- =====================================
+             BIRTHDAY WISHES
+        ====================================== -->
+
+        <section id="wishes" class="wishes-section">
+
+            <p class="section-subtitle">
+                A MESSAGE FROM MY HEART
+            </p>
+
+            <h1>HAPPY BIRTHDAY!</h1>
+
+            <div class="wish-content">
+
+                <p>
+                    Dear Best Friend,
+                </p>
+
+                <p>
+                    On your special day, I just want to
+                    remind you how important you are.
+
+                    Thank you for being a part of my life,
+                    for all the laughter, unforgettable
+                    memories and beautiful moments.
+
+                    May your life always be filled with
+                    happiness, success and endless smiles.
+
+                    Keep shining and keep being the
+                    wonderful person you are!
+                </p>
+
+                <h3>
+                    Happy Birthday, LADDU! ❤️
+                </h3>
+
+            </div>
+
+        </section>
+
+
+      <!-- =====================================
+     MEMORIES SECTION
+====================================== -->
+
+<section id="memories" class="memories-section">
+
+    <p class="section-subtitle">OUR LITTLE WORLD</p>
+
+    <h1>BEAUTIFUL MEMORIES</h1>
+
+    <p> Countless Memories ❤️</p>
+
+
+    <!-- PHOTO 01 -->
+    <div class="memory-item">
+        <div class="memory-image">
+            <img src="./WhatsApp Image 2026-12-29 at 9.45.31 AM.jpeg" alt="Memory 01">
+        </div>
+        <div class="memory-text">
+            <h2>Beautiful Beginning ❤️</h2>
+            <p>Kal raaste alag honge, magar yaari rahegi Har puraani baat dil ko pyaari rahegi,
+Chahe saalon tak mulaaqaat na ho hamari Tumse judi har yaad hamesha hamaari rahegi.</p>
+             <button class="photoMusicBtn"
+                        data-music="./Najariya (feat. Aanchal Tyagi).mp3">
+                        🎵 Play Music
+                       
+                    </button>
+        </div>
+    </div>
+
+
+    <!-- PHOTO 02 -->
+    <div class="memory-item reverse">
+        <div class="memory-image">
+            <img src="./WhatsApp Image 2026-12-29 at 9.45.40 AM.jpeg" alt="Memory 02">
+        </div>
+        <div class="memory-text">
+            <h2>Special Moments</h2>
+            <p>Hayee, kya shayri hai
+Chhoti chhoti baaton par
+Margola thinking
+Naraaz mat hua kar,
+Galti ho jaane par Maaf kar diya kar,
+Naraaz tab hona Jab hum rishta
+tod de,
+Aur aisa tab hoga Jab hum duniya
+chod de...!!.</p>
+             <button class="photoMusicBtn"
+                        data-music="./7th.mp3">
+                        🎵 Play Music
+                    </button>
+        </div>
+    </div>
+
+
+    <!-- PHOTO 03 -->
+    <div class="memory-item">
+        <div class="memory-image">
+            <img src="./IMG-20260425-WA0018.jpg" alt="Memory 03">
+        </div>
+        <div class="memory-text">
+            <h2>Crazy Memories</h2>
+            <p>endless laughter, unforgettable memories… Some days become stories, and some memories become forever!</p>
+             <button class="photoMusicBtn"
+                        data-music="./6th.mp3">
+                        🎵 Play Music
+                    </button>
+        </div>
+    </div>
+
+
+    <!-- PHOTO 04 -->
+    <div class="memory-item reverse">
+        <div class="memory-image">
+            <img src="./Snapchat-305804178.jpg" alt="Memory 04">
+        </div>
+        <div class="memory-text">
+            <h2>Forever Together</h2>
+            <p>"Every picture tells a crazy story,
+No style, no filter, still full of glory!
+Some look funny, some look weird,
+But together we're the best comedians here!.</p>
+             <button class="photoMusicBtn"
+                        data-music="./4th.mp3">
+                        🎵 Play Music
+                    </button>
+        </div>
+    </div>
+
+
+    <!-- PHOTO 05 -->
+    <div class="memory-item">
+        <div class="memory-image">
+            <img src="./4th.jpeg" alt="Memory 05">
+        </div>
+        <div class="memory-text">
+            <h2>Unforgettable Day</h2>
+            <p>-Don't know why but sky Speak with me on your birthday</p>
+             <button class="photoMusicBtn"
+                        data-music="./3rd.mp3">
+                        🎵 Play Music
+                    </button>
+        </div>
+    </div>
+
+
+    <!-- PHOTO 06 -->
+    <div class="memory-item reverse">
+        <div class="memory-image">
+            <img src="./photo9th.jpeg" alt="Memory 06">
+        </div>
+        <div class="memory-text">
+            <h2>Little Happiness</h2>
+            <p>Even when the whole world is not on my side, I will still hold my own hand and go through all the hardest parts of my life.</p>
+             <button class="photoMusicBtn"
+                        data-music="./5th.mp3">
+                        🎵 Play Music
+                    </button>
+        </div>
+    </div>
+
+
+    <!-- PHOTO 07 -->
+    <div class="memory-item">
+        <div class="memory-image">
+            <img src="./photo10th.jpeg" alt="Memory 07">
+        </div>
+        <div class="memory-text">
+            <h2>Best Memories</h2>
+            <p>The only person you need to impress is the one you see in the mirror.
+
+Make her proud</p>
+             <button class="photoMusicBtn"
+                        data-music="./2ed.mp3">
+                        🎵 Play Music
+                    </button>
+        </div>
+    </div>
+
+
+    <!-- PHOTO 08 -->
+    <div class="memory-item reverse">
+        <div class="memory-image">
+            <img src="./Photo-8th.jpeg" alt="Memory 08">
+        </div>
+        <div class="memory-text">
+            <h2>Our Brothers</h2>
+            <p>"Not brothers by blood, but brothers by heart,
+A little crazy, a little silly, never apart.
+Full of laughter, fights and endless fun,
+A bond like ours is second to none!.</p>
+             <button class="photoMusicBtn"
+                        data-music="8th.mp3">
+                        🎵 Play Music
+                    </button>
+        </div>
+    </div>
+
+
+    <!-- PHOTO 09 -->
+    <div class="memory-item">
+        <div class="memory-image">
+            <img src="./photo-10.jpeg" alt="Memory 09">
+        </div>
+        <div class="memory-text">
+            <h2>Beautiful Vibes</h2>
+            <p>Dear Bestfriend, No matter how many New people I meet in my life. You always top the list...❤❤❤
+Mid right thaikor,</p>
+             <button class="photoMusicBtn"
+                        data-music="./9TH.mp3">
+                        🎵 Play Music
+                    </button>
+        </div>
+    </div>
+
+
+    <!-- PHOTO 10 -->
+    <div class="memory-item reverse">
+        <div class="memory-image">
+            <img src="./LAST.jpeg" alt="Memory 10">
+        </div>
+        <div class="memory-text">
+            <h2>Halfway Through Memories</h2>
+            <p>" but the fun never ends,
+Filled with love, laughter and crazy friends.
+Every moment is a reason to smile,
+Making memories that last forever in style!</p>
+             <button class="photoMusicBtn"
+                        data-music="./18th.mp3">
+                        🎵 Play Music
+                    </button>
+        </div>
+    </div>
+
+
+    <!-- PHOTO 11 -->
+    <div class="memory-item">
+        <div class="memory-image">
+            <img src="./Photo11th.jpeg" alt="Memory 11">
+        </div>
+        <div class="memory-text">
+            <h2>Special Smile</h2>
+            <p>तुझ्यावर कविता लिहिली तर, कवितेला काजळ लावावं लागेल.</p>
+             <button class="photoMusicBtn"
+                        data-music="./11th.mp3">
+                        🎵 Play Music
+                    </button>
+        </div>
+    </div>
+
+
+    <!-- PHOTO 12 -->
+    <div class="memory-item reverse">
+        <div class="memory-image">
+            <img src="./photo12th.jpeg" alt="Memory 12">
+        </div>
+        <div class="memory-text">
+            <h2>Crazy Adventures</h2>
+            <p>
+"आभाळात जेवढ्या चांदण्या आहेत तेवढ तुझं आयुष्य असावं नजर ना लागो, आपल्या मैत्रीच्या नात्याला या जगातलं सगळं सुख तुझं असावं..!!! *.</p>
+             <button class="photoMusicBtn"
+                        data-music="./12TH.mp3">
+                        🎵 Play Music
+                    </button>
+        </div>
+    </div>
+
+
+    <!-- PHOTO 13 -->
+    <div class="memory-item">
+        <div class="memory-image">
+            <img src="./photo13th.jpeg" alt="Memory 13">
+        </div>
+        <div class="memory-text">
+            <h2>Me to my bestfriend</h2>
+            <p>
+
+"Meri dil ki yahi dua hai, Jin lamhon mein tum muskurati ho, woh lamhay kabhi khatam na ho,!</p>
+             <button class="photoMusicBtn"
+                        data-music="./13th.mp3">
+                        🎵 Play Music
+                    </button>
+        </div>
+    </div>
+
+
+    <!-- PHOTO 14 -->
+    <div class="memory-item reverse">
+        <div class="memory-image">
+            <img src="./photo14th.jpeg" alt="Memory 14">
+        </div>
+        <div class="memory-text">
+            <h2>Happiest Birthday♡</h2>
+            <p>Happy Birthday To A Sweet Soul, You Deserve Every Good Things That Comes Your Way, Have A Blast..!!
+</p>
+             <button class="photoMusicBtn"
+                        data-music="./14TH.mp3">
+                        🎵 Play Music
+                    </button>
+        </div>
+    </div>
+
+
+    <!-- PHOTO 15 -->
+    <div class="memory-item">
+        <div class="memory-image">
+            <img src="./photo15th.jpeg" alt="Memory 15">
+        </div>
+        <div class="memory-text">
+            <h2>Precious Moments</h2>
+            <p>You don't have to be perfect in everyone's life.
+Just be the BEST VERSION of yourself.</p>
+             <button class="photoMusicBtn"
+                        data-music="./15th.mp3">
+                        🎵 Play Music
+                    </button>
+        </div>
+    </div>
+
+
+    <!-- PHOTO 16 -->
+    <div class="memory-item reverse">
+        <div class="memory-image">
+            <img src="./photo16th.jpeg" alt="Memory 16">
+        </div>
+        <div class="memory-text">
+            <h2>Always Special</h2>
+            <p>जो जैसी नज़र से देखता है, वैसी ही हूँ मैं, वो कहते है ना जैसी दृष्टि वैसी सृष्टि !!.</p>
+             <button class="photoMusicBtn"
+                        data-music="./16th.mp3">
+                        🎵 Play Music
+                    </button>
+        </div>
+    </div>
+
+
+    <!-- PHOTO 17 -->
+    <div class="memory-item">
+        <div class="memory-image">
+            <img src="./photo17th.jpeg" alt="Memory 17">
+        </div>
+        <div class="memory-text">
+            <h2>Sweet Memories</h2>
+            <p>शोधू नको गं वेडे अख्या जगात तुझ्यासारखी कोणी शोधून भेटणार नाही, असतील माझ्या आयुष्यात लाख मैत्रिणी पण तुझी बरोबरी कुणाशीच होणार नाही..!!</p>
+             <button class="photoMusicBtn"
+                        data-music="./17th.mp3">
+                        🎵 Play Music
+                    </button>
+        </div>
+    </div>
+
+
+    <!-- PHOTO 18 -->
+    <div class="memory-item reverse">
+        <div class="memory-image">
+            <img src="./photo18th.jpeg" alt="Memory 18">
+        </div>
+        <div class="memory-text">
+            <h2>Forever Moments</h2>
+            <p>Not every girl in your life is love - some are friends, and that bond is priceless.</p>
+             <button class="photoMusicBtn"
+                        data-music="./10TH.mp3">
+                        🎵 Play Music
+                    </button>
+        </div>
+    </div>
+
+
+    <!-- PHOTO 19 -->
+    <div class="memory-item">
+        <div class="memory-image">
+            <img src="./phtoto19th.jpeg" alt="Memory 19">
+        </div>
+        <div class="memory-text">
+            <h2>One More Memory</h2>
+            <p>That one friend who has seen every version of you and still chooses to stay by your side.</p>
+             <button class="photoMusicBtn"
+                        data-music="./19th.mp3">
+                        🎵 Play Music
+                    </button>
+        </div>
+    </div>
+
+
+    <!-- PHOTO 20 -->
+    <div class="memory-item reverse">
+        <div class="memory-image">
+            <img src="./photo20th.jpeg" alt="Memory 20">
+        </div>
+        <div class="memory-text">
+            <h2>The one trio always special ❤️</h2>
+            <p>"Teen tigada, kaam bigada"
+Par mera to un dono ke bina kaam hi nhi chalta</p>
+             <button class="photoMusicBtn"
+                        data-music="./20th.mp3">
+                        🎵 Play Music
+                    </button>
+        </div>
+    </div>
+
+
+  \
+
+        </div>
+    </div>
+    <!-- VIDEO 03 -->
+    <div class="memory-item">
+        <div class="memory-video">
+            <video controls preload="metadata">
+                <source src="./Video Project 4-3.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="memory-text">
+            <h2>"Our Forever Three ❤️”</h2>
+            <p>A little video, but memories beyond measure,
+Every single moment is a priceless treasure.
+Years may pass, but these smiles will stay,
+Our craziest memories will never fade away! ❤️✨".</p>
+        </div>
+    </div>
+
+</section>
+
+
+        <!-- =====================================
+             SPECIAL SURPRISE
+        ====================================== -->
+
+        <section id="surprise" class="surprise-section">
+
+            <div class="surprise-box">
+
+                <div class="gift-icon">🎁</div>
+
+                <h1>ONE LAST SURPRISE!</h1>
+
+                <p>
+                    There is something special
+                    waiting just for you.
+                </p>
+
+                <button id="surpriseBtn" type="button">
+                    OPEN YOUR SURPRISE ❤️
+                </button>
+
+                <div id="surpriseMessage">
+
+                    <h2>YOU ARE AMAZING! ❤️</h2>
+<H2>Happy Birthday to the person who makes ordinary moments feel extraordinary! ❤️
+</H2>
+                    <p>
+काही नाती शब्दांनी समजावता येत नाहीत… त्यांना फक्त मनापासून अनुभवावं लागतं.
+तुझ्याबद्दल लिहायला बसलं की शब्द कमी पडतात, कारण काही व्यक्तींचं महत्त्व सांगण्यासाठी शब्दांपेक्षा भावना जास्त लागतात.
+तुझ्या आयुष्यात कितीही नवीन माणसं येवोत, कितीही नवीन वाटा मिळोत, पण तुझ्या चेहऱ्यावरचं हसू कधीच कमी होऊ नये.
+तुला प्रत्येक गोष्ट मिळावी जी तुझ्या मनाने कधी शांतपणे मागितली आहे. तुझी स्वप्नं पूर्ण व्हावीत आणि आयुष्याने तुला नेहमी सुंदर आश्चर्य द्यावीत.
+मला माहीत नाही भविष्यात किती आठवणी तयार होतील, पण एवढं नक्की माहीत आहे की काही माणसं आयुष्यात भेटतात ती फक्त ओळख बनण्यासाठी नाही, तर मनात एक सुंदर जागा निर्माण करण्यासाठी.
+तू माझ्यासाठी अशीच एक खास व्यक्ती आहेस.
+आजचा दिवस तुझा आहे, म्हणून आज फक्त एकच इच्छा…
+तू नेहमी आनंदी राहावंस, कारण तुझं हसणं हेच तुझ्यासाठी मनापासून मागितलेलं सर्वात सुंदर गिफ्ट आहे.<br>
+Once again, Happiest Birthday! ❤️
+Stay special, stay happy, and never stop being YOU.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             FINAL BIRTHDAY MESSAGE
+        ====================================== -->
+
+        <section class="final-section">
+
+            <h1>HAPPY BIRTHDAY ONCE AGAIN! 🎂</h1>
+
+            <p>
+                Stay happy, stay blessed
+                and keep smiling always.
+            </p>
+
+            <h2>WITH LOTS OF LOVE ❤️</h2>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer class="footer">
+
+            <p>
+                Made with ❤️ Professor_tejya
+            </p>
+        </footer>
+
+    </main>
+
+
+    <!-- =====================================
+         JAVASCRIPT FILE
+    ====================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
